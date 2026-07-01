@@ -9,10 +9,17 @@ __pycache__/
 
 # Environments & Dependencies
 anaconda_projects/
+venv/
+env/
+.venv/
 
 # Experiments & Drafts
 1st_programs.ipynb
 *.ipynb
+.ipynb_checkpoints/
+
+# IDE Settings
+.vscode/
 
 # Mac OS System Files
 .DS_Store
