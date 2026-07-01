@@ -1,0 +1,7 @@
+streamlit
+chromadb
+youtube-transcript-api
+yt-dlp
+google-genai
+python-dotenv
+requests

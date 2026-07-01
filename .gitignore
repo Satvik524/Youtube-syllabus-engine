@@ -1,0 +1,18 @@
+# Security & API Keys
+.env
+
+# Local Databases and Caches
+youtube_rag_db/
+playlist_cache.json
+storage/
+__pycache__/
+
+# Environments & Dependencies
+anaconda_projects/
+
+# Experiments & Drafts
+1st_programs.ipynb
+*.ipynb
+
+# Mac OS System Files
+.DS_Store
