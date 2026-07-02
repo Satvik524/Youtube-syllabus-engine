@@ -1,4 +1,4 @@
-# 🎓 YouTube Syllabus Engine (RAG Pipeline)
+# 🎓 YouTube Knowledge Retrieval Engine (RAG Pipeline)
 
 An end-to-end Retrieval-Augmented Generation (RAG) application designed to convert massive YouTube educational playlists into a highly accurate, hallucination-resistant vector search engine. 
 
